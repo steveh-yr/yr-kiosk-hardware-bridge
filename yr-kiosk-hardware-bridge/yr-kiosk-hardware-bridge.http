@@ -1,0 +1,6 @@
+@yr_kiosk_hardware_bridge_HostAddress = http://localhost:5191
+
+GET {{yr_kiosk_hardware_bridge_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
